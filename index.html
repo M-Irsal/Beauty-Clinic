@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glow Aesthetic • Klinik Kecantikan Premium</title>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- loading -->
+  <div id="loading"><div class="loader"></div></div>
+
+  <!-- navbar -->
+  <nav id="navbar">
+    <a href="#" class="logo">GlowAesthetic</a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#layanan">Layanan</a></li>
+      <li><a href="#dokter">Dokter</a></li>
+      <li><a href="#testimoni">Testimoni</a></li>
+      <li><a href="#promo">Promo</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+      <li><a href="#booking" class="btn-booking">Booking Sekarang</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- hero -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Reveal Your Natural Beauty</h1>
+      <p>Perawatan profesional untuk kulit sehat, cerah, dan bercahaya.</p>
+      <div class="btn-group">
+        <a href="#booking" class="btn-primary">Konsultasi Sekarang</a>
+        <a href="#layanan" class="btn-outline">Lihat Layanan</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- about -->
+  <section id="tentang" class="container">
+    <div class="about-grid">
+      <div class="about-img"><img src="img/treatment.jfif" alt="Klinik Modern"></div>
+      <div class="about-right">
+        <h2 class="section-title" style="text-align: left;">Tentang Kami</h2>
+        <p class="about-desc">Klinik kecantikan premium dengan sentuhan lembut dan hasil nyata. Setiap perawatan dirancang untuk memancarkan kepercayaan dirimu.</p>
+        <div class="features">
+          <div class="feature-item"><i class="fas fa-user-md"></i><span>Dokter Berpengalaman</span></div>
+          <div class="feature-item"><i class="fas fa-microscope"></i><span>Alat Modern</span></div>
+          <div class="feature-item"><i class="fas fa-leaf"></i><span>Produk Aman BPOM</span></div>
+          <div class="feature-item"><i class="fas fa-wallet"></i><span>Harga Transparan</span></div>
+        </div>
+        <p class="about-desc" style="margin-top: 25px;"><strong>Visi:</strong> Menjadi rumah kecantikan terpercaya.<br><strong>Misi:</strong> Perawatan personalized dan aman.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- services -->
+  <section id="layanan" class="container">
+    <h2 class="section-title">Layanan Premium</h2>
+    <p class="section-sub">Dimulai dari wajah, kepercayaan dirimu bersinar</p>
+    <div class="service-grid">
+      <div class="service-card">
+        <i class="fas fa-spa"></i>
+        <h3>Facial Treatment</h3>
+        <p>Membersihkan & menutrisi kulit dengan metode terkini.</p>
+        <button class="btn-detail" data-service="facial">Detail</button>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-bolt"></i>
+        <h3>Acne Treatment</h3>
+        <p>Solusi jerawat dengan bahan aktif aman.</p>
+        <button class="btn-detail" data-service="acne">Detail</button>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-star-of-life"></i>
+        <h3>Laser Treatment</h3>
+        <p>Mengatasi noda & meratakan warna kulit.</p>
+        <button class="btn-detail" data-service="laser">Detail</button>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-syringe"></i>
+        <h3>Botox & Filler</h3>
+        <p>Peremajaan wajah tanpa rasa sakit.</p>
+        <button class="btn-detail" data-service="botox">Detail</button>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-sun"></i>
+        <h3>Skin Rejuvenation</h3>
+        <p>Mengembalikan kekenyalan kulit.</p>
+        <button class="btn-detail" data-service="rejuvenation">Detail</button>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-magic"></i>
+        <h3>Whitening Treatment</h3>
+        <p>Cerahkan kulit secara bertahap & alami.</p>
+        <button class="btn-detail" data-service="whitening">Detail</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL DETAIL LAYANAN (akan muncul saat tombol detail diklik) -->
+  <div class="modal-overlay" id="serviceModal">
+    <div class="modal-content">
+      <span class="modal-close" id="closeModal">&times;</span>
+      <div id="modalDynamicContent">
+        <!-- Konten akan diisi oleh JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- dokter -->
+  <section id="dokter" class="container">
+    <h2 class="section-title">Tim Dokter Spesialis</h2>
+    <p class="section-sub">Ahli di bidangnya dengan pengalaman internasional</p>
+    <div class="doctor-grid">
+      <div class="doctor-card">
+        <img src="https://images.pexels.com/photos/5214996/pexels-photo-5214996.jpeg?auto=compress&cs=tinysrgb&w=600" alt="dr. Ayu">
+        <h4>dr. Ayu Lestari</h4>
+        <p>Spesialis Kulit</p>
+        <span class="exp">12 tahun pengalaman</span>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="doctor-card">
+        <img src="https://images.pexels.com/photos/6975095/pexels-photo-6975095.jpeg?auto=compress&cs=tinysrgb&w=600" alt="dr. Rina">
+        <h4>dr. Rina Wijaya</h4>
+        <p>Estetika Medis</p>
+        <span class="exp">9 tahun pengalaman</span>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="doctor-card">
+        <img src="https://images.pexels.com/photos/4173251/pexels-photo-4173251.jpeg?auto=compress&cs=tinysrgb&w=600" alt="dr. Dian">
+        <h4>dr. Dian Paramita</h4>
+        <p>Anti-Aging Expert</p>
+        <span class="exp">15 tahun pengalaman</span>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- testimoni slider -->
+  <section id="testimoni" class="container">
+    <h2 class="section-title">Kata Mereka</h2>
+    <div class="testimonial-slider">
+      <div class="slide active">
+        <img src="https://images.pexels.com/photos/762020/pexels-photo-762020.jpeg?auto=compress&cs=tinysrgb&w=600" alt="client">
+        <div class="stars">★★★★★</div>
+        <p class="comment">"Kulitku jadi lebih cerah dan lembut setelah facial glow. Pelayanan ramah!"</p>
+        <h4>Sarah Amalia</h4>
+        <span>Ibu Rumah Tangga</span>
+      </div>
+      <div class="slide">
+        <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=600" alt="client">
+        <div class="stars">★★★★★</div>
+        <p class="comment">"Acne treatmentnya ampuh banget, jerawat meradang reda dalam 3 hari."</p>
+        <h4>Dina Kartika</h4>
+        <span>Mahasiswi</span>
+      </div>
+      <div class="slide">
+        <img src="https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg?auto=compress&cs=tinysrgb&w=600" alt="client">
+        <div class="stars">★★★★★</div>
+        <p class="comment">"Suasana klinik mewah, dokter menjelaskan detail. Worth it!"</p>
+        <h4>Nadia Salsabila</h4>
+        <span>Pengusaha</span>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+      <button id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- promo section -->
+  <section id="promo" class="promo-section">
+    <div class="container">
+      <h2 class="section-title" style="color:white;">Promo Spesial</h2>
+      <div class="promo-grid">
+        <div class="promo-card">
+          <h3>-30%</h3>
+          <p>Facial Brightening + masker kolagen</p>
+        </div>
+        <div class="promo-card">
+          <h3>Paket Hemat</h3>
+          <p>3x Laser Genesis + konsultasi gratis</p>
+        </div>
+        <div class="promo-card">
+          <h3>Gratis</h3>
+          <p>Konsultasi untuk pertama kali booking</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- booking form -->
+  <section id="booking" class="container">
+    <h2 class="section-title">Booking Sekarang</h2>
+    <p class="section-sub">Isi data, kami akan konfirmasi via WhatsApp</p>
+    <form id="bookingForm" class="booking-form">
+      <div class="form-group">
+        <input type="text" id="name" placeholder="Nama lengkap" required>
+      </div>
+      <div class="form-group">
+        <input type="tel" id="whatsapp" placeholder="Nomor WhatsApp" required>
+      </div>
+      <div class="form-group">
+        <select id="treatment">
+          <option>Facial Treatment</option>
+          <option>Acne Treatment</option>
+          <option>Laser Treatment</option>
+          <option>Botox & Filler</option>
+          <option>Skin Rejuvenation</option>
+          <option>Whitening Treatment</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <input type="date" id="date" required>
+      </div>
+      <div class="form-group">
+        <textarea rows="3" id="message" placeholder="Pesan (opsional)"></textarea>
+      </div>
+      <button type="submit" class="btn-submit">Kirim Permintaan Booking</button>
+    </form>
+  </section>
+
+  <!-- kontak & footer -->
+  <section id="kontak" class="container">
+    <h2 class="section-title">Hubungi Kami</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="info-item">
+          <i class="fas fa-map-pin"></i>
+          <span>Jl. Melati No. 88, Jakarta Selatan</span>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-phone-alt"></i>
+          <span>+62 21 1234 5678</span>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-envelope"></i>
+          <span>hello@glowaesthetic.id</span>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-clock"></i>
+          <span>Senin - Sabtu: 09.00 - 20.00</span>
+        </div>
+        <div class="social-icons" style="justify-content: flex-start;">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126930.30524547115!2d106.735689!3d-6.229728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945d34d7d%3A0x401576857f44a79!2sJakarta!5e0!3m2!1sid!2sid!4v1711445678901" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-content">
+      <p>© 2025 GlowAesthetic. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Designed by: Glow Team</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- back to top -->
+  <div class="back-to-top" id="backToTop">
+    <i class="fas fa-chevron-up"></i>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
